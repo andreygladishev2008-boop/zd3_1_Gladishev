@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кино ТВ</string>
+    <string name="splash_title">MOVIE TV</string>
+    <string name="splash_subtitle">Фильмы и сериалы на большом экране</string>
+
+    <string name="login_title">Вход</string>
+    <string name="email_hint">Почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="login_error">Заполните все поля</string>
+
+    <string name="channels_title">Мои каналы</string>
+    <string name="search_hint">Поиск по названию фильма…</string>
+    <string name="loading">Загрузка…</string>
+    <string name="load_error">Не удалось загрузить фильмы</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="back">‹ Назад</string>
+    <string name="details_error">Не удалось получить информацию о фильме</string>
+</resources>
